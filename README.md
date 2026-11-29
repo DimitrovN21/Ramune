@@ -63,6 +63,7 @@ Only shows in your **Watching** list are tracked. Anything else gets a quiet not
 - your Ramune version (**Settings → About**)
 - what you did, what you expected and what happened instead
 - a screenshot, if it's something you can see
+- Ramune's log, if something failed without showing why: **Settings → About → Log → Show log**, then attach `ramune.log`
 
 ## Uninstall
 
